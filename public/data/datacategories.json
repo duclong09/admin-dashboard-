@@ -1,0 +1,24 @@
+{
+    "categoriesData": [
+      {
+        "name": "Painkillers",
+        "value": 25
+      },
+      {
+        "name": "Antibiotics",
+        "value": 20
+      },
+      {
+        "name": "Cosmetics",
+        "value": 18
+      },
+      {
+        "name": "Vitamins",
+        "value": 22
+      },
+      {
+        "name": "Skincare",
+        "value": 15
+      }
+    ]
+  }
